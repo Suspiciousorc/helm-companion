@@ -1,4 +1,4 @@
-# HELM Companion · WEB.06a
+# HELM Companion · WEB.06b
 
 Static public tabletop reference. No backend, account system, subscription, or Google Drive storage required.
 
@@ -30,3 +30,6 @@ WEB.05 was visually accepted on desktop. WEB.06a passed offline JavaScript schem
 
 ## Local data
 Favorites, training progress and Workspace drafts use browser-local storage. Export drafts before clearing browser data or switching computers. Local authoring is a view, not authentication. Nothing created in the Workshop is automatically published.
+
+## WEB.06b
+18 abbreviated spell profiles, level/school filters and separate reference JSON. Class lists, detailed material requirements, complete edition-specific rules and native automation deferred. New summaries manually prepared from general SRD knowledge; source-by-source verification pending. Existing creature data unchanged.

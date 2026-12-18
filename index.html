@@ -9,7 +9,7 @@
 <header>
   <button class="brand" id="brand" aria-label="HELM Companion home"><span class="brand-mark" aria-hidden="true">H</span><span>HELM <span class="brand-sub">COMPANION</span></span></button>
   <nav id="nav" aria-label="Main navigation"></nav>
-  <span class="release">WEB.06a <span class="release-dot"></span></span>
+  <span class="release">WEB.06b <span class="release-dot"></span></span>
 </header>
 <main>
   <section id="home" hidden></section>
@@ -17,12 +17,12 @@
     <div class="page-head"><div><h1 id="heading"></h1><p id="description"></p></div><label class="role-label">View<select id="role" aria-label="Reference or local authoring view"><option value="gm">Local authoring</option><option value="player">Player reference</option><option value="public">Public reference</option></select></label></div>
     <div class="filters" id="filters"><label class="search-box"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Search by name, effect or rule…" aria-label="Search resources"></label><select id="system" aria-label="Game system"><option value="all">All systems</option><option value="helm">HELM documentation</option><option value="dnd.2014">D&amp;D 2014</option><option value="dnd.2024">D&amp;D 2024</option></select><button id="favorites" aria-pressed="false">☆ Favorites</button></div>
     <div class="categories" id="categories"></div>
-    <div id="bestiaryFilters" class="bestiary-filters" aria-label="Bestiary filters" hidden></div>
+    <div id="spellFilters" class="bestiary-filters" hidden></div><div id="bestiaryFilters" class="bestiary-filters" aria-label="Bestiary filters" hidden></div>
     <p id="status" role="status" hidden></p>
     <div class="layout" id="layout"><section id="results" aria-label="Resources"></section><article class="panel" id="detail" aria-label="Resource details" tabindex="-1"></article></div>
   </section>
 </main>
 <footer><span>HELM Companion · Independent tabletop reference</span><button id="sources" class="text-button">Sources &amp; licensing</button><span>Browser-local drafts · no live connection</span></footer>
 <dialog id="sourceDialog"><h2>Sources &amp; licensing</h2><p>Rules references are abbreviated and adapted, not complete rulebooks. Check the corresponding SRD when adjudicating edge cases.</p><div id="attributions"></div><form method="dialog"><button>Close</button></form></dialog>
-<script src="data.js"></script><script src="bestiary.js"></script><script src="creature_ui.js"></script><script src="interface.js"></script><script src="studio.js"></script><script src="workspace.js"></script><script src="workshop_schema.js"></script><script src="workshop.js"></script><script src="app.js"></script>
+<script src="data.js"></script><script src="bestiary.js"></script><script src="creature_ui.js"></script><script src="spellbook.js"></script><script src="spell_ui.js"></script><script src="interface.js"></script><script src="studio.js"></script><script src="workspace.js"></script><script src="workshop_schema.js"></script><script src="workshop.js"></script><script src="app.js"></script>
 </body></html>
