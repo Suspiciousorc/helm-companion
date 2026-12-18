@@ -1,0 +1,474 @@
+{
+  "format": "helm.relationships.1",
+  "execution": "none",
+  "relationships": [
+    {
+      "source": "dnd.2014.spell.invisibility",
+      "target": "dnd.2014.condition.invisible",
+      "kind": "condition reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.darkness",
+      "target": "dnd.2014.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.light",
+      "target": "dnd.2014.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.darkvision",
+      "target": "dnd.2014.rule.dim-light",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.darkvision",
+      "target": "dnd.2014.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.attack-roll",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.fireball",
+      "target": "dnd.2014.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.shatter",
+      "target": "dnd.2014.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.fighter",
+      "target": "dnd.2014.ability.second-wind",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.fighter",
+      "target": "dnd.2014.ability.extra-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.rogue",
+      "target": "dnd.2014.ability.sneak-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.barbarian",
+      "target": "dnd.2014.ability.rage",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.paladin",
+      "target": "dnd.2014.ability.lay-on-hands",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.ability.darkvision-trait",
+      "target": "dnd.2014.rule.darkvision",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.torch",
+      "target": "dnd.2014.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.detect-magic",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.invisibility",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.darkness",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.dagger",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.longsword",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.greatsword",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.shortbow",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.longbow",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.handaxe",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.mace",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.padded-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.leather-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.studded-leather-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.hide-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.scale-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.breastplate",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.half-plate-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.ring-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.chain-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.splint-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.plate-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.shield",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.invisibility",
+      "target": "dnd.2024.condition.invisible",
+      "kind": "condition reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.darkness",
+      "target": "dnd.2024.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.light",
+      "target": "dnd.2024.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkvision",
+      "target": "dnd.2024.rule.dim-light",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkvision",
+      "target": "dnd.2024.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkness",
+      "target": "dnd.2024.rule.heavily-obscured",
+      "kind": "visibility reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.dim-light",
+      "target": "dnd.2024.rule.lightly-obscured",
+      "kind": "visibility reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.attack-roll",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.fireball",
+      "target": "dnd.2024.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.shatter",
+      "target": "dnd.2024.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.fighter",
+      "target": "dnd.2024.ability.second-wind",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.fighter",
+      "target": "dnd.2024.ability.extra-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.rogue",
+      "target": "dnd.2024.ability.sneak-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.barbarian",
+      "target": "dnd.2024.ability.rage",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.paladin",
+      "target": "dnd.2024.ability.lay-on-hands",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.ability.darkvision-trait",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.torch",
+      "target": "dnd.2024.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.detect-magic",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.invisibility",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.darkness",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.padded-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.leather-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.studded-leather-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.hide-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.scale-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.breastplate",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.half-plate-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.ring-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.chain-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.splint-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.plate-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.shield",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.creature.wolf",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "sense reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.creature.weasel",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "sense reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.dagger",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.longsword",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.greatsword",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.shortbow",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.longbow",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.handaxe",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.mace",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    }
+  ]
+}

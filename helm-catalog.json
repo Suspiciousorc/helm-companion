@@ -1,6 +1,6 @@
 {
   "format": "helm.public-catalog.1",
-  "release": "WEB.06d",
+  "release": "WEB.06e",
   "contractVersion": "0.2.0",
   "scope": "public-only",
   "execution": "none",
@@ -12217,6 +12217,608 @@
           }
         ]
       }
+    },
+    {
+      "id": "dnd.2014.rule.bright-light",
+      "title": "Bright Light",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.bright-light",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Bright Light",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Bright light permits normal vision for creatures that can see.",
+                "text": "Bright light permits normal vision for creatures that can see.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "d97f2d695f18e12c808118852af638daf638cf00b7ccdb26b5ca23fd4ff228d7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.dim-light",
+      "title": "Dim Light",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.dim-light",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Dim Light",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Dim light creates a lightly obscured area.",
+                "text": "Dim light creates a lightly obscured area.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b519b1111c052d91e9ef139321e3a5c06fd6498988f665636340fdfade14f638"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.darkness",
+      "title": "Darkness",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.darkness",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Darkness",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Ordinary darkness creates a heavily obscured area; special senses may alter visibility.",
+                "text": "Ordinary darkness creates a heavily obscured area; special senses may alter visibility.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "59194f4e70fa5a67a87738cbd8aee15ccec71a5588ef024c855daeb9c33d2aae"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.attack-roll",
+      "title": "Attack Roll",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.attack-roll",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Attack Roll",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Roll a d20 and add applicable modifiers; an attack hits when the total equals or exceeds the target Armor Class.",
+                "text": "Roll a d20 and add applicable modifiers; an attack hits when the total equals or exceeds the target Armor Class.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "3a92960f2bf09d0937fec90c2158245be2c2a2424717a217463dce15180cde6f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.armor-class",
+      "title": "Armor Class",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.armor-class",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Armor Class",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Armor Class represents how difficult a creature is to hit with an attack.",
+                "text": "Armor Class represents how difficult a creature is to hit with an attack.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "199d53cf0178fd4f0328f5ac71e6e55c3fb2be30f64961a6507eefd4a9b8c6cc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.concentration",
+      "title": "Concentration",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.concentration",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Concentration",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Some spells require concentration. Taking damage can require a Constitution saving throw to maintain it.",
+                "text": "Some spells require concentration. Taking damage can require a Constitution saving throw to maintain it.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "d1cd8ce411ef4ebcb20f8e74fab7c2afd9d3892c49aad887ff3e9b240e297174"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.rule.saving-throw",
+      "title": "Saving Throw",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2014",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.rule.saving-throw",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Saving Throw",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.1 (SRD 5.1) by Wizards of the Coast LLC, available at https://dnd.wizards.com/resources/systems-reference-document. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://dnd.wizards.com/resources/systems-reference-document"
+              },
+              "payload": {
+                "summary": "Roll a d20 and add the relevant ability modifier and proficiency when applicable; compare against the DC.",
+                "text": "Roll a d20 and add the relevant ability modifier and proficiency when applicable; compare against the DC.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2e94f711c8bbeb1a514932a1b3d29ae7220035deeeb910e5b13085478d2a52e5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.bright-light",
+      "title": "Bright Light",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.bright-light",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Bright Light",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Bright light permits normal vision for creatures that can see.",
+                "text": "Bright light permits normal vision for creatures that can see.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f20f1f6bd15cea263ab930531865c8b3720be327f7d22ba63dd30b8e3e581524"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.dim-light",
+      "title": "Dim Light",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.dim-light",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Dim Light",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Dim light creates a lightly obscured area.",
+                "text": "Dim light creates a lightly obscured area.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "378c8c95b7382494d8c8a7604a241a1b2984e8b35349ccb366724e6bc05b2c74"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.darkness",
+      "title": "Darkness",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.darkness",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Darkness",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Ordinary darkness creates a heavily obscured area; special senses may alter visibility.",
+                "text": "Ordinary darkness creates a heavily obscured area; special senses may alter visibility.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "36138949ac82047dc2e80c3477a08645534600de429ad629ab8d9d016af9f7d2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.attack-roll",
+      "title": "Attack Roll",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.attack-roll",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Attack Roll",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Roll a d20 and add applicable modifiers; an attack hits when the total equals or exceeds the target Armor Class.",
+                "text": "Roll a d20 and add applicable modifiers; an attack hits when the total equals or exceeds the target Armor Class.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "e427e645a4dc04cce2232490bb34cde1a1c70b1b95dce4f689ec77eb73a4b9b0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.armor-class",
+      "title": "Armor Class",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.armor-class",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Armor Class",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Armor Class represents how difficult a creature is to hit with an attack.",
+                "text": "Armor Class represents how difficult a creature is to hit with an attack.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2ae6deb1ee484b07a2bc4c0cacaa25936dbc478a44967f2620283f1f60153e4f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.concentration",
+      "title": "Concentration",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.concentration",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Concentration",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Some spells require concentration. Taking damage can require a Constitution saving throw to maintain it.",
+                "text": "Some spells require concentration. Taking damage can require a Constitution saving throw to maintain it.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2580741a16f17cc2bb04a9dc0cd91304b8e93b6d05fad2175564363a73abf7e9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.rule.saving-throw",
+      "title": "Saving Throw",
+      "version": "0.1.0",
+      "type": "rule",
+      "edition": "2024",
+      "destination": "codex",
+      "operation": "open_rule",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.rule.saving-throw",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "rule",
+              "title": "Saving Throw",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "Adapted and summarized from System Reference Document 5.2 (SRD 5.2) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. Licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://www.dndbeyond.com/srd"
+              },
+              "payload": {
+                "summary": "Roll a d20 and add the relevant ability modifier and proficiency when applicable; compare against the DC.",
+                "text": "Roll a d20 and add the relevant ability modifier and proficiency when applicable; compare against the DC.",
+                "tags": [
+                  "reference"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2e5b4ad6eac21536085abff242cea21dfcfe6803aa3c1f940a127c7fe959e98c"
+          }
+        ]
+      }
     }
   ],
   "spellbook": {
@@ -12229,5 +12831,475 @@
     "format": "helm.equipment.reference.1",
     "count": 58
   },
-  "character": "helm-character.json"
+  "character": "helm-character.json",
+  "relationships": [
+    {
+      "source": "dnd.2014.spell.invisibility",
+      "target": "dnd.2014.condition.invisible",
+      "kind": "condition reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.darkness",
+      "target": "dnd.2014.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.light",
+      "target": "dnd.2014.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.darkvision",
+      "target": "dnd.2014.rule.dim-light",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.darkvision",
+      "target": "dnd.2014.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.rule.attack-roll",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.fireball",
+      "target": "dnd.2014.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.shatter",
+      "target": "dnd.2014.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.fighter",
+      "target": "dnd.2014.ability.second-wind",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.fighter",
+      "target": "dnd.2014.ability.extra-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.rogue",
+      "target": "dnd.2014.ability.sneak-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.barbarian",
+      "target": "dnd.2014.ability.rage",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.class.paladin",
+      "target": "dnd.2014.ability.lay-on-hands",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.ability.darkvision-trait",
+      "target": "dnd.2014.rule.darkvision",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.torch",
+      "target": "dnd.2014.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.detect-magic",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.invisibility",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.spell.darkness",
+      "target": "dnd.2014.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.dagger",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.longsword",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.greatsword",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.shortbow",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.longbow",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.handaxe",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.mace",
+      "target": "dnd.2014.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.padded-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.leather-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.studded-leather-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.hide-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.scale-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.breastplate",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.half-plate-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.ring-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.chain-mail",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.splint-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.plate-armor",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2014.item.shield",
+      "target": "dnd.2014.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.invisibility",
+      "target": "dnd.2024.condition.invisible",
+      "kind": "condition reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.darkness",
+      "target": "dnd.2024.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.light",
+      "target": "dnd.2024.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkvision",
+      "target": "dnd.2024.rule.dim-light",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkvision",
+      "target": "dnd.2024.rule.darkness",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.darkness",
+      "target": "dnd.2024.rule.heavily-obscured",
+      "kind": "visibility reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.dim-light",
+      "target": "dnd.2024.rule.lightly-obscured",
+      "kind": "visibility reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.rule.attack-roll",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.fireball",
+      "target": "dnd.2024.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.shatter",
+      "target": "dnd.2024.rule.saving-throw",
+      "kind": "saving throw reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.fighter",
+      "target": "dnd.2024.ability.second-wind",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.fighter",
+      "target": "dnd.2024.ability.extra-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.rogue",
+      "target": "dnd.2024.ability.sneak-attack",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.barbarian",
+      "target": "dnd.2024.ability.rage",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.class.paladin",
+      "target": "dnd.2024.ability.lay-on-hands",
+      "kind": "class feature",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.ability.darkvision-trait",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "vision reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.torch",
+      "target": "dnd.2024.rule.bright-light",
+      "kind": "lighting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.detect-magic",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.invisibility",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.spell.darkness",
+      "target": "dnd.2024.rule.concentration",
+      "kind": "casting reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.padded-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.leather-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.studded-leather-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.hide-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.scale-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.breastplate",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.half-plate-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.ring-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.chain-mail",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.splint-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.plate-armor",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.shield",
+      "target": "dnd.2024.rule.armor-class",
+      "kind": "equipment reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.creature.wolf",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "sense reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.creature.weasel",
+      "target": "dnd.2024.rule.darkvision",
+      "kind": "sense reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.dagger",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.longsword",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.greatsword",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.shortbow",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.longbow",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.handaxe",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    },
+    {
+      "source": "dnd.2024.item.mace",
+      "target": "dnd.2024.rule.attack-roll",
+      "kind": "combat reference",
+      "status": "reference-suggestion"
+    }
+  ]
 }
