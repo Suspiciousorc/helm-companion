@@ -1,6 +1,6 @@
 {
   "format": "helm.public-catalog.1",
-  "release": "WEB.06b",
+  "release": "WEB.06d",
   "contractVersion": "0.2.0",
   "scope": "public-only",
   "execution": "none",
@@ -7534,11 +7534,4700 @@
           }
         ]
       }
+    },
+    {
+      "id": "dnd.2014.item.dagger",
+      "title": "Dagger",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.dagger",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Dagger",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Finesse",
+                  "Light",
+                  "Thrown (20/60 ft)"
+                ],
+                "value": {
+                  "amount": 2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 1,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "dbf32edca918ed2cd77751e41f85050b9e58b2584c3ea53db142d205d413b868"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.longsword",
+      "title": "Longsword",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.longsword",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Longsword",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Versatile (1d10)"
+                ],
+                "value": {
+                  "amount": 15,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 3,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "3a14b7f112e62265dd45cebfe21838e58792297448a3e6a5fe578a32351497ee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.greatsword",
+      "title": "Greatsword",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.greatsword",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Greatsword",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Heavy",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 6,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "24a85aeab74a0699e0733a519baabc8aafdc38f7fe1896fea9ee2627844ff5e9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.shortbow",
+      "title": "Shortbow",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.shortbow",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Shortbow",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Ammunition (80/320 ft)",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 25,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "9b2ef609d1fe5ad74513a97529a995b7b2bdd596d6300fc91a2b20632ca3dfcb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.longbow",
+      "title": "Longbow",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.longbow",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Longbow",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Ammunition (150/600 ft)",
+                  "Heavy",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "bf7624ae9ad445fe44f1df122498d1877bd4694f7a61490e723ddb8d5e3ae444"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.quarterstaff",
+      "title": "Quarterstaff",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.quarterstaff",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Quarterstaff",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Versatile (1d8)"
+                ],
+                "value": {
+                  "amount": 0.2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 4,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "57a9b0d4f37c35ba47a021441890bb0a4d58a1f2b32fc740243641e6741e4825"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.handaxe",
+      "title": "Handaxe",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.handaxe",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Handaxe",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Light",
+                  "Thrown (20/60 ft)"
+                ],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "19a1900dc63cb5585d53c9790611812be800a9dd8a8b69bcc02ed008bea64aae"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.rapier",
+      "title": "Rapier",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.rapier",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Rapier",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Finesse"
+                ],
+                "value": {
+                  "amount": 25,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "cbff27f9900ed516b919a7d787371391e020cfc1ea0b8cd5ec7a3f2bb93f298f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.mace",
+      "title": "Mace",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.mace",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Mace",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "None"
+                ],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 4,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b2bbad335c441e9b5c5c6ca664b6536566a22ef4dd76de1c96ee32e9383aaf47"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.torch",
+      "title": "Torch",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.torch",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Torch",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Burns for 1 hour; bright light 20 ft and dim light 20 ft farther.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 0.01,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 1,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "8b02e4aafc3b70df5ee977058bcae43148fc26e00823aefe339b604bffd0b545"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.lantern-hooded",
+      "title": "Lantern, Hooded",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.lantern-hooded",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Lantern, Hooded",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Bright light 30 ft and dim light 30 ft farther when lit.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "1ebdbfe475d81237fcc423b1dc1167976c9c0469935912ab2fba0a8ef7e6f620"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.rope-hempen",
+      "title": "Rope, Hempen",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.rope-hempen",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Rope, Hempen",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "50 feet of rope.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 1,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 10,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "8805aff1bc62cee678462d98d555ab287d4011b8d81aca20f1b23fab298ada98"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.backpack",
+      "title": "Backpack",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.backpack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Backpack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Container for adventuring supplies.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 5,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "c76fd7158ed9f3d20b69bdeda3544cbf38ae0674d467437382d64727f521b176"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.potion-of-healing",
+      "title": "Potion of Healing",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.potion-of-healing",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Potion of Healing",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Restores 2d4 + 2 hit points.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "7efb01647c6daf018cf72404ad1e0e101635e74571217f0336731a78fd0f6d25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.bag-of-holding",
+      "title": "Bag of Holding",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.bag-of-holding",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Bag of Holding",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Extradimensional storage; consult source for capacity and restrictions.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "de396ce04b4b00ac4fbea996da6d76e1ce49a1ffd7386245e0c2e0a3374c1ce3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.ring-of-protection",
+      "title": "Ring of Protection",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.ring-of-protection",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Ring of Protection",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "+1 bonus to AC and saving throws while worn and attuned.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "d1db0df7c128a4ec6d468d226084c53a6e6526580818b67cf783b400397ccd57"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.dagger",
+      "title": "Dagger",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.dagger",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Dagger",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Finesse",
+                  "Light",
+                  "Thrown (20/60 ft)"
+                ],
+                "value": {
+                  "amount": 2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 1,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "7c21bf0f306eb84d204eeaae117771edec89f715633595bc75014d30ec6565c6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.longsword",
+      "title": "Longsword",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.longsword",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Longsword",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Versatile (1d10)"
+                ],
+                "value": {
+                  "amount": 15,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 3,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a5394e95f21f2b4d72b965cf32195b04cba145d21b2fd7e83188161e78a99668"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.greatsword",
+      "title": "Greatsword",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.greatsword",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Greatsword",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Heavy",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 6,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "56af705e8c3ee1518209bfc8e9a470ebd996c385a137be12de298e38954636dd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.shortbow",
+      "title": "Shortbow",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.shortbow",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Shortbow",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Ammunition (80/320 ft)",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 25,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "76f73d74af5deddba6c99c0dc7e0ebb1d44685082552682f0d54d86bb89c18b7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.longbow",
+      "title": "Longbow",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.longbow",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Longbow",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Ammunition (150/600 ft)",
+                  "Heavy",
+                  "Two-Handed"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0edee9903a6d6a9644f6dd1496d8d2fa862dc89dcc655f8f4026b872a4d674f4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.quarterstaff",
+      "title": "Quarterstaff",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.quarterstaff",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Quarterstaff",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Versatile (1d8)"
+                ],
+                "value": {
+                  "amount": 0.2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 4,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f83ffbb0fe95f3ded4b0ba6e352ffb9799219db57d535a4be3b8c7dcc4e24c15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.handaxe",
+      "title": "Handaxe",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.handaxe",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Handaxe",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Light",
+                  "Thrown (20/60 ft)"
+                ],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "85804d4657fdfa960eb04d24c9198d69a500153e81f9c1656345e6a53df6464d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.rapier",
+      "title": "Rapier",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.rapier",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Rapier",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "Finesse"
+                ],
+                "value": {
+                  "amount": 25,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0858e587aa056362121b8379b592debf1852482bc5e557f8731a43ce9d160960"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.mace",
+      "title": "Mace",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.mace",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Mace",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Weapon reference; consult edition rules for proficiency and properties.",
+                "category": "Weapon",
+                "quantity": 1,
+                "properties": [
+                  "None"
+                ],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 4,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2a1701d699c7588cebc2af64ffc3d5ea1f03ff3467378caaabe356f84786de77"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.torch",
+      "title": "Torch",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.torch",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Torch",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Burns for 1 hour; bright light 20 ft and dim light 20 ft farther.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 0.01,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 1,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "7e317c46b4d8531cbcf3605bcee91863bdfdf272aef351600c7e67265e5482a9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.lantern-hooded",
+      "title": "Lantern, Hooded",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.lantern-hooded",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Lantern, Hooded",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Bright light 30 ft and dim light 30 ft farther when lit.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 2,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a157dc393edc1b558ee916b42e5164c7bc572ddfd1d20d027088ff2fc2b30d87"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.rope",
+      "title": "Rope",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.rope",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Rope",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "50 feet of rope.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 1,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 5,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "4d6243329f7b08904427af769d9cf9f04599ad35c508a4382dfe3b05d7e06da3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.backpack",
+      "title": "Backpack",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.backpack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Backpack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Container for adventuring supplies.",
+                "category": "Adventuring gear",
+                "quantity": 1,
+                "properties": [],
+                "value": {
+                  "amount": 2,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 5,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "4fbaaa538b08e98335e603d1dd40aa2bccdcf4e402a807df99067aa5066864ee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.potion-of-healing",
+      "title": "Potion of Healing",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.potion-of-healing",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Potion of Healing",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Restores 2d4 + 2 hit points.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f9a7b9b7e8405e5deafe76bf5c35d00e878ff11de9e2e90ba1606ac9098332e4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.bag-of-holding",
+      "title": "Bag of Holding",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.bag-of-holding",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Bag of Holding",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "Extradimensional storage; consult source for capacity and restrictions.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "785f9245dd6aecfe00e8a3f9a1dffe6ba219f00b6a98027ab1dca5df0635811b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.item.ring-of-protection",
+      "title": "Ring of Protection",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2024",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.item.ring-of-protection",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Ring of Protection",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "summary": "+1 bonus to AC and saving throws while worn and attuned.",
+                "category": "Magic item",
+                "quantity": 1,
+                "properties": []
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "56142e7eb99144c03d5f4cad14f67836337a0a02b0c95bfbb4941dfc9e12a2fc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.padded-armor",
+      "title": "Padded Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.padded-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Padded Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 11 + Dexterity modifier. Check armor training requirements.",
+                "category": "Light armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 11 + Dexterity modifier",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 5,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 8,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f35b28a4308c93590c6da36b04bfa5576c9e4f60eceaac7e16be87f7f573f807"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.leather-armor",
+      "title": "Leather Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.leather-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Leather Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 11 + Dexterity modifier. Check armor training requirements.",
+                "category": "Light armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 11 + Dexterity modifier"
+                ],
+                "value": {
+                  "amount": 10,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 10,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "7d4eb8fa5442c163abb769abdcf0bf178e4d476f9548edce355e633187702eff"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.studded-leather-armor",
+      "title": "Studded Leather Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.studded-leather-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Studded Leather Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 12 + Dexterity modifier. Check armor training requirements.",
+                "category": "Light armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 12 + Dexterity modifier"
+                ],
+                "value": {
+                  "amount": 45,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 13,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0da954c4dedd329a57478f7575a2779c53374a6a0d44126e49abf61fa5724a64"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.hide-armor",
+      "title": "Hide Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.hide-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Hide Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 12 + Dexterity modifier (maximum +2). Check armor training requirements.",
+                "category": "Medium armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 12 + Dexterity modifier (maximum +2)"
+                ],
+                "value": {
+                  "amount": 10,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 12,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "baf0267a98a0eb8174be59b08e865e922acf85764b3e0d5364cdffd7ea7fd9a6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.chain-shirt",
+      "title": "Chain Shirt",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.chain-shirt",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Chain Shirt",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 13 + Dexterity modifier (maximum +2). Check armor training requirements.",
+                "category": "Medium armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 13 + Dexterity modifier (maximum +2)"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 20,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "828ca699ac1ca9b8136db32f9daddc8c5143ed085bb68c019c667f4c7ef48cc0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.scale-mail",
+      "title": "Scale Mail",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.scale-mail",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Scale Mail",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 14 + Dexterity modifier (maximum +2). Check armor training requirements.",
+                "category": "Medium armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 14 + Dexterity modifier (maximum +2)",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 50,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 45,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "49392e65b93314b0242a707c4a9fcc667a34848abe36286ec473ef40ce2ab8dd"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.breastplate",
+      "title": "Breastplate",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.breastplate",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Breastplate",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 14 + Dexterity modifier (maximum +2). Check armor training requirements.",
+                "category": "Medium armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 14 + Dexterity modifier (maximum +2)"
+                ],
+                "value": {
+                  "amount": 400,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 20,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "189e9ba24bf800f1bfa69e90ceb5001d0b17d373722d0990f676b531cb90121b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.half-plate-armor",
+      "title": "Half Plate Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.half-plate-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Half Plate Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 15 + Dexterity modifier (maximum +2). Check armor training requirements.",
+                "category": "Medium armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 15 + Dexterity modifier (maximum +2)",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 750,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 40,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "6988e45078a2d5383169de54352d7fce68bd4df768950141dcb020eb1ac92658"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.ring-mail",
+      "title": "Ring Mail",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.ring-mail",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Ring Mail",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 14. Check armor training requirements.",
+                "category": "Heavy armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 14",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 30,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 40,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "36a5758bca3e0316b875afa7dcdc09ab099b624ca03f39136e5c224eb78eecec"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.chain-mail",
+      "title": "Chain Mail",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.chain-mail",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Chain Mail",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 16. Check armor training requirements.",
+                "category": "Heavy armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 16",
+                  "Strength 13",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 75,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 55,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "8c565048e898cea8f089e282970435a95df97a74fb4862f67d141f7f2dabd5aa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.splint-armor",
+      "title": "Splint Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.splint-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Splint Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 17. Check armor training requirements.",
+                "category": "Heavy armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 17",
+                  "Strength 15",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 200,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 60,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "17b92bda2d21089a4d187cd8319a027519c8defec4edb0243f3ef9ed57ca366b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.plate-armor",
+      "title": "Plate Armor",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.plate-armor",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Plate Armor",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: 18. Check armor training requirements.",
+                "category": "Heavy armor",
+                "quantity": 1,
+                "properties": [
+                  "AC 18",
+                  "Strength 15",
+                  "Stealth disadvantage"
+                ],
+                "value": {
+                  "amount": 1500,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 65,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "aa11746332e56b44281117029398387ae796e5f4e3289964d0862e3f6c4776b1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.item.shield",
+      "title": "Shield",
+      "version": "0.1.0",
+      "type": "item",
+      "edition": "2014",
+      "destination": "inventory",
+      "operation": "prepare_item",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.item.shield",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "item",
+              "title": "Shield",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "summary": "Armor reference. Armor Class: +2. Check armor training requirements.",
+                "category": "Shield",
+                "quantity": 1,
+                "properties": [
+                  "AC +2"
+                ],
+                "value": {
+                  "amount": 10,
+                  "currency": "gp"
+                },
+                "weight": {
+                  "value": 6,
+                  "unit": "lb"
+                }
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "810f30d58759073194fca24891b636e787f06f5385023a448fa8e949ae40155f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.barbarian",
+      "title": "Barbarian",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.barbarian",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Barbarian",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d12",
+                "savingThrows": "STR, CON",
+                "primaryAbilities": "Strength",
+                "signatureFeature": "Rage"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "80afbc90f1adc4f95b5913d9f3b6756cc698f5312b311540e8195a88b8495ff6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.bard",
+      "title": "Bard",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.bard",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Bard",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "DEX, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Bardic Inspiration"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "18948bfb22b7bd143525f86864cd6636d7f9542162bdfeee5e05e20e97a00a2a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.cleric",
+      "title": "Cleric",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.cleric",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Cleric",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Wisdom",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a942fd190952af77c49927ce72fbebc6188ea68d39cb417dbd6caebbe89cc37a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.druid",
+      "title": "Druid",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.druid",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Druid",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "INT, WIS",
+                "primaryAbilities": "Wisdom",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "27dc646511637cb4790a009a92caf1836f15c395b2df42fb0c0a7c65f88d20aa"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.fighter",
+      "title": "Fighter",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.fighter",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Fighter",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "STR, CON",
+                "primaryAbilities": "Strength or Dexterity",
+                "signatureFeature": "Second Wind"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "42be0e0ab49bf400d5867d0904c8c4e800053728cdaf55b5d43e28d0aa13a6bb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.monk",
+      "title": "Monk",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.monk",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Monk",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "STR, DEX",
+                "primaryAbilities": "Dexterity and Wisdom",
+                "signatureFeature": "Martial Arts"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "67652c66e9174d03a1de357e51d9828561069adc6caa29a0a3c71fe0c58f1fe4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.paladin",
+      "title": "Paladin",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.paladin",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Paladin",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Strength and Charisma",
+                "signatureFeature": "Lay on Hands"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "fbdadd6f5a480c8ed3146ac0596c637406a173afe8c7482d4267d8feca4ef641"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.ranger",
+      "title": "Ranger",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.ranger",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Ranger",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "STR, DEX",
+                "primaryAbilities": "Dexterity and Wisdom",
+                "signatureFeature": "Martial combat"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "96f262c91d96ee940edf243b7551aff6297dc25c8f661a49be008407b78a0668"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.rogue",
+      "title": "Rogue",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.rogue",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Rogue",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "DEX, INT",
+                "primaryAbilities": "Dexterity",
+                "signatureFeature": "Sneak Attack"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0a67f3862be629c8494fff62cac452f2763c8ccbb82214103e16dee790272e6b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.sorcerer",
+      "title": "Sorcerer",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.sorcerer",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Sorcerer",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d6",
+                "savingThrows": "CON, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "ca6a2016e4f0262029d8808ff354bcb1085c64fb2e99ab8e3cd30f54f79e1dc7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.warlock",
+      "title": "Warlock",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.warlock",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Warlock",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Pact Magic"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "667cfed1076e60a9aed9fd2e66e28306b53f81036e7a8174c2fc07676e46720f"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.class.wizard",
+      "title": "Wizard",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.class.wizard",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Wizard",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d6",
+                "savingThrows": "INT, WIS",
+                "primaryAbilities": "Intelligence",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "25314cef29519c1d9d10591f312faba9c9a74e379336e6afec59ee1fb67ddfc5"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.darkvision-trait",
+      "title": "Darkvision trait",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.darkvision-trait",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Darkvision trait",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Allows vision in dim light and darkness within the trait’s stated range; darkness is perceived without color."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "654a11c87b46a8be9e3f387109b29e0727b31f4017a75dbe67e06a2bcd47f1b9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.extra-attack",
+      "title": "Extra Attack",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.extra-attack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Extra Attack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Allows additional attacks with the Attack action when granted by a class feature."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b87e76a6f8f849cb24fb95e49c694e89f9cc99e6d155465e7c4e4d08f0d78bdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.sneak-attack",
+      "title": "Sneak Attack",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.sneak-attack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Sneak Attack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Adds damage to a qualifying attack once per turn; consult the source for requirements."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "1948617e17132160699ae65efcc8b5525da546c314dc867f070e559244dee988"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.second-wind",
+      "title": "Second Wind",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.second-wind",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Second Wind",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Fighter feature that restores hit points; uses and recovery depend on edition and level."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0cd03b5714d5128b419dacaabbf4ec1c225242b47946b1f8ca8778be4a895c7e"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.lay-on-hands",
+      "title": "Lay on Hands",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.lay-on-hands",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Lay on Hands",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Paladin feature using a healing pool; consult edition-specific activation and recovery."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b7c1d2cbd99be143852a30149ba5e0fb2105e3e96e60e1018016d27fc78e1105"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.rage",
+      "title": "Rage",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.rage",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Rage",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Barbarian feature granting combat benefits subject to activation and ending rules."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "10944d782b6539b60231e70640482efda68dc69fe3965e972dd34bcc9e17c222"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.dwarf",
+      "title": "Dwarf",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.dwarf",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Dwarf",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Dwarven ancestry includes resilience and darkvision."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "0696fc13c0dc78207c8eef074906b072bafb4b7353cbdd1560b829b8c0af9262"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.elf",
+      "title": "Elf",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.elf",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Elf",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Elven ancestry includes darkvision and Fey Ancestry."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "28abd19153f0bfa38bad5dd8d8bdca41a9a3cb50406b43831cc92c3345d75e9a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.halfling",
+      "title": "Halfling",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.halfling",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Halfling",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Halfling ancestry includes luck and bravery."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "ba9c4af80e54aac162bd044d8b3535dbde150abbf0c2ba1db2d62494eea7841c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.human",
+      "title": "Human",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.human",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Human",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Human ancestry provides adaptable character options."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "5a81850a9b7e748ec83eb7253f9ac09a1e2c17f55e0d89f590ae40ec7f69c4fc"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.dragonborn",
+      "title": "Dragonborn",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.dragonborn",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Dragonborn",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Dragonborn ancestry includes a breath weapon and damage resistance."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "901f9a3c5bfaba78c324882aea9cb6a13b66a2c6e2cfa200b804ebeeed8057a4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.gnome",
+      "title": "Gnome",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.gnome",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Gnome",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Gnomish ancestry includes darkvision and mental resilience."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "ebb6cfcb6cd964d5b9419b6fbb0b9f479b1b1403f8d7080caf0c84120fba294c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.tiefling",
+      "title": "Tiefling",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.tiefling",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Tiefling",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Ancestry",
+                "summary": "Tiefling ancestry includes supernatural heritage and innate magic."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "fe81389ca4f1b84b43745d7eb1b6ddeeaf62a4010b30b1c4c99203f3f99e575a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.barbarian",
+      "title": "Barbarian",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.barbarian",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Barbarian",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d12",
+                "savingThrows": "STR, CON",
+                "primaryAbilities": "Strength",
+                "signatureFeature": "Rage"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b43b72796cdb54c4952fee4dd6cd90810dcb7cc33aa1861b191ebc524d0ed884"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.bard",
+      "title": "Bard",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.bard",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Bard",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "DEX, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Bardic Inspiration"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "c5f5323660cf6ef5ddea3687209f7450904dfb0a98c8b8d15ff8e3de0b8b0cab"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.cleric",
+      "title": "Cleric",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.cleric",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Cleric",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Wisdom",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "b46b68a56360482ad6c8a573df84cf76cb3fdd3a4b6da5d80ea76bcbe34b1cee"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.druid",
+      "title": "Druid",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.druid",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Druid",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "INT, WIS",
+                "primaryAbilities": "Wisdom",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "01c4da6ae39c2c0153e050d896acf3497e588088b13b154bf797ccaedbb5eeac"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.fighter",
+      "title": "Fighter",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.fighter",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Fighter",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "STR, CON",
+                "primaryAbilities": "Strength or Dexterity",
+                "signatureFeature": "Second Wind"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "7dd766d9d5be74c096487bd1963e05e27081214ab0702faeac96c88f96c1aa01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.monk",
+      "title": "Monk",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.monk",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Monk",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "STR, DEX",
+                "primaryAbilities": "Dexterity and Wisdom",
+                "signatureFeature": "Martial Arts"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "c4995caa8e4b695946997f45756460445a67d3cf9557bd7663c4aebc375f15b0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.paladin",
+      "title": "Paladin",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.paladin",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Paladin",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Strength and Charisma",
+                "signatureFeature": "Lay on Hands"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2d3b8fdaf5af8f3a51e521fd33ff122594ae36c66d1a71f37ce1a87f5599b3b8"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.ranger",
+      "title": "Ranger",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.ranger",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Ranger",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d10",
+                "savingThrows": "STR, DEX",
+                "primaryAbilities": "Dexterity and Wisdom",
+                "signatureFeature": "Martial combat"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a5c9081f2af88437e9a8686fe5a73adf099e08b0a0d1589548dd5f6dbbaa1d3b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.rogue",
+      "title": "Rogue",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.rogue",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Rogue",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "DEX, INT",
+                "primaryAbilities": "Dexterity",
+                "signatureFeature": "Sneak Attack"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "cbe859d16f35846152edd201f5d5af20471429a8daa920b5c16b5c434a6d9ea2"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.sorcerer",
+      "title": "Sorcerer",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.sorcerer",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Sorcerer",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d6",
+                "savingThrows": "CON, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "74baa29d8a34652193c3e11b4637d1b8db3898d439221f3728b9678e623d0649"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.warlock",
+      "title": "Warlock",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.warlock",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Warlock",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d8",
+                "savingThrows": "WIS, CHA",
+                "primaryAbilities": "Charisma",
+                "signatureFeature": "Pact Magic"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "e56d78fa4a133f2a4208e854eec33a28becae91236f56b06701c55a8063e905a"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.class.wizard",
+      "title": "Wizard",
+      "version": "0.1.0",
+      "type": "class",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_class",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.class.wizard",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "class",
+              "title": "Wizard",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Class",
+                "summary": "Class overview; consult the edition-specific source for progression and training.",
+                "hitDie": "d6",
+                "savingThrows": "INT, WIS",
+                "primaryAbilities": "Intelligence",
+                "signatureFeature": "Spellcasting"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "670b7e5ac676232aa4ab98087c677ed8efdfebc0e1865a450c4519499e89abde"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.darkvision-trait",
+      "title": "Darkvision trait",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.darkvision-trait",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Darkvision trait",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Allows vision in dim light and darkness within the trait’s stated range; darkness is perceived without color."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "e0ac9dafc08c04937551bc90bdb05cbe1a6d4cab3885a37df7501d99e3a31771"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.extra-attack",
+      "title": "Extra Attack",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.extra-attack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Extra Attack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Allows additional attacks with the Attack action when granted by a class feature."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "1b70a63ae483bfc22d94aca623cd7c680fe61830083fab70f573662ca71e573d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.sneak-attack",
+      "title": "Sneak Attack",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.sneak-attack",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Sneak Attack",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Adds damage to a qualifying attack once per turn; consult the source for requirements."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f01402997107ad217b483ed7742e5f409c12d0022db9c4163a668c16a91b1ba1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.second-wind",
+      "title": "Second Wind",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.second-wind",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Second Wind",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Fighter feature that restores hit points; uses and recovery depend on edition and level."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "c67c2545df8d1caafe6da77039a606448628c99cf7f5670055078c89d6eaa416"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.lay-on-hands",
+      "title": "Lay on Hands",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.lay-on-hands",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Lay on Hands",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Paladin feature using a healing pool; consult edition-specific activation and recovery."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "79c92d197a882362e60b977de4b98c28577c6e12ba5eac37666f4a92c81e9e17"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.rage",
+      "title": "Rage",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.rage",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Rage",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feature",
+                "summary": "Barbarian feature granting combat benefits subject to activation and ending rules."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a1b07fe7a0b4e46ffb0b08a7545f917b46e7dae3c21e9b06c8450428b1dd5fbb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.dwarf",
+      "title": "Dwarf",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.dwarf",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Dwarf",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Dwarven ancestry includes resilience and darkvision."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "a7e8efdc2e14ae02448cf693310afb6f2e6ee34c1e742f3e5532e2dde1ebf617"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.elf",
+      "title": "Elf",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.elf",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Elf",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Elven ancestry includes darkvision and Fey Ancestry."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "dca37495299fceaafaa8b33efa191fe993b6d4ed189c69a2e7fd778f7ccc9077"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.halfling",
+      "title": "Halfling",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.halfling",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Halfling",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Halfling ancestry includes luck and bravery."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "6aca73c07aeaa3c06b6db5b3df87708d6e57a8adc916a8463107cb8bb7747f48"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.human",
+      "title": "Human",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.human",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Human",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Human ancestry provides adaptable character options."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "2914b03f9987c0240543fa09718f9fcfbd64c8474c8fb62cc4b878b81fd5fe89"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.dragonborn",
+      "title": "Dragonborn",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.dragonborn",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Dragonborn",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Dragonborn ancestry includes a breath weapon and damage resistance."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "744b1324b4caf4462bb39b96630504ecd1b779339f7b7788ebcb9ed59e330c71"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.gnome",
+      "title": "Gnome",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.gnome",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Gnome",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Gnomish ancestry includes darkvision and mental resilience."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "714b263fcc487356c42c991eda2ce8b2ae2de3226a439a72aa50871b7fd5316c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.tiefling",
+      "title": "Tiefling",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.tiefling",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Tiefling",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Species",
+                "summary": "Tiefling ancestry includes supernatural heritage and innate magic."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "c4112e4d1cc84e6571670ac460c842427b6bd00a4837502cc941236a81ab0fb3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.acolyte",
+      "title": "Acolyte",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.acolyte",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Acolyte",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Background",
+                "summary": "Religious service background.",
+                "skills": [
+                  "Insight",
+                  "Religion"
+                ]
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "777d9d59672136a245b2083e9baa0fa8d9f6bf787e993ef34424627b4d81c33c"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.acolyte",
+      "title": "Acolyte",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.acolyte",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Acolyte",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Background",
+                "summary": "Religious service background.",
+                "skills": [
+                  "Insight",
+                  "Religion"
+                ],
+                "originFeat": "Magic Initiate (Cleric)"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "06811a6e269d81d3cca17a12e32b8b31c86b9edddc3f84e3d084c9dcb3e4e05b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.soldier",
+      "title": "Soldier",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.soldier",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Soldier",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Background",
+                "summary": "Military service background.",
+                "skills": [
+                  "Athletics",
+                  "Intimidation"
+                ],
+                "originFeat": "Savage Attacker"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "8494faa42e5d275a94f61a22c132981d4f0bbb502f5d1d9d7d4e7c46a168bc4b"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.sage",
+      "title": "Sage",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.sage",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Sage",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Background",
+                "summary": "Scholarly background.",
+                "skills": [
+                  "Arcana",
+                  "History"
+                ],
+                "originFeat": "Magic Initiate (Wizard)"
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "f7bd78d515787ffed0cb58533435fe682f3db0b059678d8f2c9c47dabb7bc0eb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.savage-attacker",
+      "title": "Savage Attacker",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.savage-attacker",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Savage Attacker",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feat",
+                "summary": "Origin feat that lets you roll weapon damage dice twice and choose a result once per turn when you hit with a weapon."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "9a7275ac91e8aeba469e1048867e8abaec8a276992f16a560f6618746310b812"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2024.ability.magic-initiate",
+      "title": "Magic Initiate",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2024",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2024.ability.magic-initiate",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Magic Initiate",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2024"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material from the System Reference Document 5.2.1 (“SRD 5.2.1”) by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.2/SRD_CC_v5.2.1.pdf"
+              },
+              "payload": {
+                "category": "Feat",
+                "summary": "Origin feat granting limited spellcasting from a selected spell list."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "d7a00c292f51ce229a518a55fa9f829280581e11d0f6e9bcac1fa1aad8ed241d"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dnd.2014.ability.grappler",
+      "title": "Grappler",
+      "version": "0.1.0",
+      "type": "ability",
+      "edition": "2014",
+      "destination": "character",
+      "operation": "prepare_ability",
+      "package": {
+        "format": "helm.package.1",
+        "entries": [
+          {
+            "resource": {
+              "id": "dnd.2014.ability.grappler",
+              "version": "0.1.0",
+              "contractVersion": "0.2.0",
+              "type": "ability",
+              "title": "Grappler",
+              "visibility": "public",
+              "system": {
+                "id": "dnd",
+                "edition": "2014"
+              },
+              "license": {
+                "identifier": "CC-BY-4.0",
+                "attribution": "This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+                "source": "https://media.dndbeyond.com/compendium-images/srd/5.1/SRD_CC_v5.1.pdf"
+              },
+              "payload": {
+                "category": "Feat",
+                "summary": "Feat focused on grappling; consult the source for prerequisites and benefits."
+              },
+              "actions": [],
+              "dependencies": []
+            },
+            "sha256": "8469be2495d0c7704de5b15ce16fc4fcaa70a3f7cecdc78b0498b297625edf9f"
+          }
+        ]
+      }
     }
   ],
   "spellbook": {
     "url": "helm-spellbook.json",
     "format": "helm.spellbook.reference.1",
     "count": 18
-  }
+  },
+  "equipment": {
+    "url": "helm-equipment.json",
+    "format": "helm.equipment.reference.1",
+    "count": 58
+  },
+  "character": "helm-character.json"
 }

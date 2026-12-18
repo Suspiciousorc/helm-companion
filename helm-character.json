@@ -1,0 +1,520 @@
+{
+  "format": "helm.character.reference.1",
+  "execution": "none",
+  "profiles": [
+    {
+      "id": "dnd.2014.class.barbarian",
+      "edition": "2014",
+      "title": "Barbarian",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d12",
+      "savingThrows": "STR, CON",
+      "primaryAbilities": "Strength",
+      "signatureFeature": "Rage"
+    },
+    {
+      "id": "dnd.2014.class.bard",
+      "edition": "2014",
+      "title": "Bard",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "DEX, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Bardic Inspiration"
+    },
+    {
+      "id": "dnd.2014.class.cleric",
+      "edition": "2014",
+      "title": "Cleric",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Wisdom",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2014.class.druid",
+      "edition": "2014",
+      "title": "Druid",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "INT, WIS",
+      "primaryAbilities": "Wisdom",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2014.class.fighter",
+      "edition": "2014",
+      "title": "Fighter",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "STR, CON",
+      "primaryAbilities": "Strength or Dexterity",
+      "signatureFeature": "Second Wind"
+    },
+    {
+      "id": "dnd.2014.class.monk",
+      "edition": "2014",
+      "title": "Monk",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "STR, DEX",
+      "primaryAbilities": "Dexterity and Wisdom",
+      "signatureFeature": "Martial Arts"
+    },
+    {
+      "id": "dnd.2014.class.paladin",
+      "edition": "2014",
+      "title": "Paladin",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Strength and Charisma",
+      "signatureFeature": "Lay on Hands"
+    },
+    {
+      "id": "dnd.2014.class.ranger",
+      "edition": "2014",
+      "title": "Ranger",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "STR, DEX",
+      "primaryAbilities": "Dexterity and Wisdom",
+      "signatureFeature": "Martial combat"
+    },
+    {
+      "id": "dnd.2014.class.rogue",
+      "edition": "2014",
+      "title": "Rogue",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "DEX, INT",
+      "primaryAbilities": "Dexterity",
+      "signatureFeature": "Sneak Attack"
+    },
+    {
+      "id": "dnd.2014.class.sorcerer",
+      "edition": "2014",
+      "title": "Sorcerer",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d6",
+      "savingThrows": "CON, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2014.class.warlock",
+      "edition": "2014",
+      "title": "Warlock",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Pact Magic"
+    },
+    {
+      "id": "dnd.2014.class.wizard",
+      "edition": "2014",
+      "title": "Wizard",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d6",
+      "savingThrows": "INT, WIS",
+      "primaryAbilities": "Intelligence",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2014.ability.darkvision-trait",
+      "edition": "2014",
+      "title": "Darkvision trait",
+      "category": "Feature",
+      "summary": "Allows vision in dim light and darkness within the trait’s stated range; darkness is perceived without color."
+    },
+    {
+      "id": "dnd.2014.ability.extra-attack",
+      "edition": "2014",
+      "title": "Extra Attack",
+      "category": "Feature",
+      "summary": "Allows additional attacks with the Attack action when granted by a class feature."
+    },
+    {
+      "id": "dnd.2014.ability.sneak-attack",
+      "edition": "2014",
+      "title": "Sneak Attack",
+      "category": "Feature",
+      "summary": "Adds damage to a qualifying attack once per turn; consult the source for requirements."
+    },
+    {
+      "id": "dnd.2014.ability.second-wind",
+      "edition": "2014",
+      "title": "Second Wind",
+      "category": "Feature",
+      "summary": "Fighter feature that restores hit points; uses and recovery depend on edition and level."
+    },
+    {
+      "id": "dnd.2014.ability.lay-on-hands",
+      "edition": "2014",
+      "title": "Lay on Hands",
+      "category": "Feature",
+      "summary": "Paladin feature using a healing pool; consult edition-specific activation and recovery."
+    },
+    {
+      "id": "dnd.2014.ability.rage",
+      "edition": "2014",
+      "title": "Rage",
+      "category": "Feature",
+      "summary": "Barbarian feature granting combat benefits subject to activation and ending rules."
+    },
+    {
+      "id": "dnd.2014.ability.dwarf",
+      "edition": "2014",
+      "title": "Dwarf",
+      "category": "Ancestry",
+      "summary": "Dwarven ancestry includes resilience and darkvision."
+    },
+    {
+      "id": "dnd.2014.ability.elf",
+      "edition": "2014",
+      "title": "Elf",
+      "category": "Ancestry",
+      "summary": "Elven ancestry includes darkvision and Fey Ancestry."
+    },
+    {
+      "id": "dnd.2014.ability.halfling",
+      "edition": "2014",
+      "title": "Halfling",
+      "category": "Ancestry",
+      "summary": "Halfling ancestry includes luck and bravery."
+    },
+    {
+      "id": "dnd.2014.ability.human",
+      "edition": "2014",
+      "title": "Human",
+      "category": "Ancestry",
+      "summary": "Human ancestry provides adaptable character options."
+    },
+    {
+      "id": "dnd.2014.ability.dragonborn",
+      "edition": "2014",
+      "title": "Dragonborn",
+      "category": "Ancestry",
+      "summary": "Dragonborn ancestry includes a breath weapon and damage resistance."
+    },
+    {
+      "id": "dnd.2014.ability.gnome",
+      "edition": "2014",
+      "title": "Gnome",
+      "category": "Ancestry",
+      "summary": "Gnomish ancestry includes darkvision and mental resilience."
+    },
+    {
+      "id": "dnd.2014.ability.tiefling",
+      "edition": "2014",
+      "title": "Tiefling",
+      "category": "Ancestry",
+      "summary": "Tiefling ancestry includes supernatural heritage and innate magic."
+    },
+    {
+      "id": "dnd.2024.class.barbarian",
+      "edition": "2024",
+      "title": "Barbarian",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d12",
+      "savingThrows": "STR, CON",
+      "primaryAbilities": "Strength",
+      "signatureFeature": "Rage"
+    },
+    {
+      "id": "dnd.2024.class.bard",
+      "edition": "2024",
+      "title": "Bard",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "DEX, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Bardic Inspiration"
+    },
+    {
+      "id": "dnd.2024.class.cleric",
+      "edition": "2024",
+      "title": "Cleric",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Wisdom",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2024.class.druid",
+      "edition": "2024",
+      "title": "Druid",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "INT, WIS",
+      "primaryAbilities": "Wisdom",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2024.class.fighter",
+      "edition": "2024",
+      "title": "Fighter",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "STR, CON",
+      "primaryAbilities": "Strength or Dexterity",
+      "signatureFeature": "Second Wind"
+    },
+    {
+      "id": "dnd.2024.class.monk",
+      "edition": "2024",
+      "title": "Monk",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "STR, DEX",
+      "primaryAbilities": "Dexterity and Wisdom",
+      "signatureFeature": "Martial Arts"
+    },
+    {
+      "id": "dnd.2024.class.paladin",
+      "edition": "2024",
+      "title": "Paladin",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Strength and Charisma",
+      "signatureFeature": "Lay on Hands"
+    },
+    {
+      "id": "dnd.2024.class.ranger",
+      "edition": "2024",
+      "title": "Ranger",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d10",
+      "savingThrows": "STR, DEX",
+      "primaryAbilities": "Dexterity and Wisdom",
+      "signatureFeature": "Martial combat"
+    },
+    {
+      "id": "dnd.2024.class.rogue",
+      "edition": "2024",
+      "title": "Rogue",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "DEX, INT",
+      "primaryAbilities": "Dexterity",
+      "signatureFeature": "Sneak Attack"
+    },
+    {
+      "id": "dnd.2024.class.sorcerer",
+      "edition": "2024",
+      "title": "Sorcerer",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d6",
+      "savingThrows": "CON, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2024.class.warlock",
+      "edition": "2024",
+      "title": "Warlock",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d8",
+      "savingThrows": "WIS, CHA",
+      "primaryAbilities": "Charisma",
+      "signatureFeature": "Pact Magic"
+    },
+    {
+      "id": "dnd.2024.class.wizard",
+      "edition": "2024",
+      "title": "Wizard",
+      "category": "Class",
+      "summary": "Class overview; consult the edition-specific source for progression and training.",
+      "hitDie": "d6",
+      "savingThrows": "INT, WIS",
+      "primaryAbilities": "Intelligence",
+      "signatureFeature": "Spellcasting"
+    },
+    {
+      "id": "dnd.2024.ability.darkvision-trait",
+      "edition": "2024",
+      "title": "Darkvision trait",
+      "category": "Feature",
+      "summary": "Allows vision in dim light and darkness within the trait’s stated range; darkness is perceived without color."
+    },
+    {
+      "id": "dnd.2024.ability.extra-attack",
+      "edition": "2024",
+      "title": "Extra Attack",
+      "category": "Feature",
+      "summary": "Allows additional attacks with the Attack action when granted by a class feature."
+    },
+    {
+      "id": "dnd.2024.ability.sneak-attack",
+      "edition": "2024",
+      "title": "Sneak Attack",
+      "category": "Feature",
+      "summary": "Adds damage to a qualifying attack once per turn; consult the source for requirements."
+    },
+    {
+      "id": "dnd.2024.ability.second-wind",
+      "edition": "2024",
+      "title": "Second Wind",
+      "category": "Feature",
+      "summary": "Fighter feature that restores hit points; uses and recovery depend on edition and level."
+    },
+    {
+      "id": "dnd.2024.ability.lay-on-hands",
+      "edition": "2024",
+      "title": "Lay on Hands",
+      "category": "Feature",
+      "summary": "Paladin feature using a healing pool; consult edition-specific activation and recovery."
+    },
+    {
+      "id": "dnd.2024.ability.rage",
+      "edition": "2024",
+      "title": "Rage",
+      "category": "Feature",
+      "summary": "Barbarian feature granting combat benefits subject to activation and ending rules."
+    },
+    {
+      "id": "dnd.2024.ability.dwarf",
+      "edition": "2024",
+      "title": "Dwarf",
+      "category": "Species",
+      "summary": "Dwarven ancestry includes resilience and darkvision."
+    },
+    {
+      "id": "dnd.2024.ability.elf",
+      "edition": "2024",
+      "title": "Elf",
+      "category": "Species",
+      "summary": "Elven ancestry includes darkvision and Fey Ancestry."
+    },
+    {
+      "id": "dnd.2024.ability.halfling",
+      "edition": "2024",
+      "title": "Halfling",
+      "category": "Species",
+      "summary": "Halfling ancestry includes luck and bravery."
+    },
+    {
+      "id": "dnd.2024.ability.human",
+      "edition": "2024",
+      "title": "Human",
+      "category": "Species",
+      "summary": "Human ancestry provides adaptable character options."
+    },
+    {
+      "id": "dnd.2024.ability.dragonborn",
+      "edition": "2024",
+      "title": "Dragonborn",
+      "category": "Species",
+      "summary": "Dragonborn ancestry includes a breath weapon and damage resistance."
+    },
+    {
+      "id": "dnd.2024.ability.gnome",
+      "edition": "2024",
+      "title": "Gnome",
+      "category": "Species",
+      "summary": "Gnomish ancestry includes darkvision and mental resilience."
+    },
+    {
+      "id": "dnd.2024.ability.tiefling",
+      "edition": "2024",
+      "title": "Tiefling",
+      "category": "Species",
+      "summary": "Tiefling ancestry includes supernatural heritage and innate magic."
+    },
+    {
+      "id": "dnd.2014.ability.acolyte",
+      "edition": "2014",
+      "title": "Acolyte",
+      "category": "Background",
+      "summary": "Religious service background.",
+      "skills": [
+        "Insight",
+        "Religion"
+      ]
+    },
+    {
+      "id": "dnd.2024.ability.acolyte",
+      "edition": "2024",
+      "title": "Acolyte",
+      "category": "Background",
+      "summary": "Religious service background.",
+      "skills": [
+        "Insight",
+        "Religion"
+      ],
+      "originFeat": "Magic Initiate (Cleric)"
+    },
+    {
+      "id": "dnd.2024.ability.soldier",
+      "edition": "2024",
+      "title": "Soldier",
+      "category": "Background",
+      "summary": "Military service background.",
+      "skills": [
+        "Athletics",
+        "Intimidation"
+      ],
+      "originFeat": "Savage Attacker"
+    },
+    {
+      "id": "dnd.2024.ability.sage",
+      "edition": "2024",
+      "title": "Sage",
+      "category": "Background",
+      "summary": "Scholarly background.",
+      "skills": [
+        "Arcana",
+        "History"
+      ],
+      "originFeat": "Magic Initiate (Wizard)"
+    },
+    {
+      "id": "dnd.2024.ability.savage-attacker",
+      "edition": "2024",
+      "title": "Savage Attacker",
+      "category": "Feat",
+      "summary": "Origin feat that lets you roll weapon damage dice twice and choose a result once per turn when you hit with a weapon."
+    },
+    {
+      "id": "dnd.2024.ability.magic-initiate",
+      "edition": "2024",
+      "title": "Magic Initiate",
+      "category": "Feat",
+      "summary": "Origin feat granting limited spellcasting from a selected spell list."
+    },
+    {
+      "id": "dnd.2014.ability.grappler",
+      "edition": "2014",
+      "title": "Grappler",
+      "category": "Feat",
+      "summary": "Feat focused on grappling; consult the source for prerequisites and benefits."
+    }
+  ]
+}
