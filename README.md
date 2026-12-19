@@ -42,3 +42,6 @@ Favorites, training progress and Workspace drafts use browser-local storage. Exp
 
 ## WEB.06e
 78 editorial reference links and 14 abbreviated rules. Links are non-executable and not independently source audited.
+
+## WEB.06f — preparation tools
+Treasure and Encounters navigation adds local builders using existing edition-tagged equipment and creature IDs. Encounter thresholds are manually transcribed reference estimates; source audit pending. 2014 adjusted XP and party-size multipliers are separate from 2024 raw XP budgets. Custom random coin/valuable rewards are not official treasure tables. Candidate exports are not native HELM contracts; no live connection. Edition changes clear pack rows. No persistent pack storage yet. Existing catalog and resource data are unchanged.
