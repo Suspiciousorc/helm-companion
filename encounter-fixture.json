@@ -1,0 +1,49 @@
+{
+  "format": "helm.encounter.candidate.1",
+  "edition": "2014",
+  "name": "New encounter",
+  "execution": "none",
+  "requiresGMReview": true,
+  "rows": [
+    {
+      "id": "dnd.2014.creature.bandit",
+      "name": "Bandit",
+      "xp": 25,
+      "cr": "1/8",
+      "quantity": 1
+    },
+    {
+      "id": "dnd.2014.creature.giant-spider",
+      "name": "Giant Spider",
+      "xp": 200,
+      "cr": "1",
+      "quantity": 1
+    }
+  ],
+  "result": {
+    "thresholds": [
+      1250,
+      2500,
+      3750,
+      5500
+    ],
+    "names": [
+      "Easy",
+      "Medium",
+      "Hard",
+      "Deadly"
+    ],
+    "raw": 225,
+    "adjusted": 337.5,
+    "multiplier": 1.5,
+    "count": 2,
+    "difficulty": "Below Easy",
+    "partyLevels": [
+      5,
+      5,
+      5,
+      5,
+      5
+    ]
+  }
+}

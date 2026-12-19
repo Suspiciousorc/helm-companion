@@ -1,0 +1,30 @@
+{
+  "format": "helm.loot.candidate.1",
+  "edition": "2014",
+  "name": "New loot pack",
+  "execution": "none",
+  "requiresGMReview": true,
+  "rows": [
+    {
+      "name": "Art object",
+      "quantity": 1,
+      "valueGp": 10,
+      "kind": "valuables"
+    },
+    {
+      "id": "dnd.2014.item.backpack",
+      "name": "Backpack",
+      "quantity": 1
+    }
+  ],
+  "result": {
+    "currency": {
+      "cp": 0,
+      "sp": 0,
+      "ep": 0,
+      "gp": 170,
+      "pp": 0
+    },
+    "knownValueGp": 180
+  }
+}
